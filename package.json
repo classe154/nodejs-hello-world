@@ -1,0 +1,18 @@
+{
+  "name": "nodejs-hello-world",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --env-file=.env.local main.js",
+    "watch": "node --watch --env-file=.env main.js"
+  },
+  "keywords": [],
+  "author": "Samuel Panicucci",
+  "license": "AGGRATIS",
+  "packageManager": "pnpm@10.30.3",
+  "type": "module",
+  "dependencies": {
+    "cowsayjs": "^2.0.0"
+  }
+}
