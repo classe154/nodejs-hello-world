@@ -5,7 +5,11 @@
   "main": "index.js",
   "scripts": {
     "start": "node --env-file=.env main.js",
-    "watch": "node --watch --env-file=.env main.js"
+    "watch": "node --watch --env-file=.env main.js",
+    "example:01": "node examples/01-hello-world.js",
+    "example:02": "node --env-file=.env examples/02-env-variables.js",
+    "example:03": "node --env-file=.env examples/03-langchain-api.js",
+    "example:04": "node examples/04-process-argv.js"
   },
   "keywords": [],
   "author": "Samuel Panicucci",
